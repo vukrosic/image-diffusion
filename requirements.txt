@@ -1,0 +1,4 @@
+accelerate
+diffusers
+datasets
+matplotlib
